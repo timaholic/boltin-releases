@@ -1,3 +1,3 @@
-# Tether releases
+# Bolt In releases
 
-Installers are under [Releases](https://github.com/timaholic/tether-releases/releases). The app reads its update feed from appcast.xml.
+Installers are under [Releases](https://github.com/timaholic/boltin-releases/releases). The app reads its update feed from appcast.xml.
