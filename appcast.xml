@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Bolt In</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Mon, 21 Dec 2026 20:34:19 -0700</pubDate>
+            <link>https://gainware.io</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>The first release of Bolt In (formerly Tether). Choose <b>Terminal</b> or <b>Headless</b> on each Mac. Macs pair with a code, and everything between them is encrypted.</p>
+]]></description>
+            <enclosure url="https://github.com/timaholic/boltin-releases/releases/download/v1.0.0/BoltIn-1.0.0.dmg" length="2157507" type="application/octet-stream" sparkle:edSignature="zSunwJhwcPnUSUZvFS9G82XEt3HDri7B20g+ipDgBor3TEdSwr3r2txhcHnO0C3CLwTGhwM/Qmi1EBjbb/pdCg=="/>
+        </item>
+    </channel>
+</rss>
