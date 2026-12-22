@@ -3,6 +3,24 @@
     <channel>
         <title>Bolt In</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Tue, 22 Dec 2026 01:18:07 -0700</pubDate>
+            <link>https://gainware.io</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p><b>Thunderbolt needs no code.</b> Plug in the cable and you're connected. The 4-digit code is only for Wi-Fi and Ethernet.</p>
+<ul>
+<li>Simpler setup, with the two permissions one at a time.</li>
+<li>Fixed: Bolt In could be missing from the Accessibility list.</li>
+<li>New, simpler windows, and only one code question at a time.</li>
+</ul>
+<p>Update <b>both</b> Macs: until then, a cable still asks for the code. Anyone who can plug a Thunderbolt cable into a Headless Mac can now connect to it. A locked Mac still asks for its password.</p>
+]]></description>
+            <enclosure url="https://github.com/timaholic/boltin-releases/releases/download/v1.1.0/BoltIn-1.1.0.dmg" length="2223248" type="application/octet-stream" sparkle:edSignature="ZM1MEuiRVqd2c0dvu6EaYqXr5FaS8+6E06XVRDVWFoFgVLK1V4rJ3k2xySdLHW57fyV5ZavZgUdv4OveXO9wDQ=="/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Mon, 21 Dec 2026 22:23:16 -0700</pubDate>
             <link>https://gainware.io</link>
