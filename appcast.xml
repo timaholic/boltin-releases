@@ -3,6 +3,30 @@
     <channel>
         <title>Bolt In</title>
         <item>
+            <title>1.3.0</title>
+            <pubDate>Fri, 25 Dec 2026 15:54:52 -0700</pubDate>
+            <link>https://gainware.io</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p><b>Low Network Impact.</b> A new setting for Wi-Fi and for networks you share with other gear. It keeps the other Mac's picture to about 25 Mbit/s, sent as an even flow.</p>
+<ul>
+<li>Turn it on in the menu bar menu or in Settings, on the Mac you sit at. It's off by default.</li>
+<li>When only small things change, they still arrive exactly. While a video plays or a page scrolls, the whole picture looks a little softer, then turns sharp again when it stops.</li>
+<li>Both Macs need this update for it. It isn't used on a Thunderbolt cable.</li>
+</ul>
+<p><b>Macs come back by themselves.</b> On by default.</p>
+<ul>
+<li>A Mac you were using over the network that drops off (it restarted, the network went away) is connected again when it's found, also when Bolt In opens. Its window opens behind what you're working in.</li>
+<li>A Mac you disconnected stays disconnected until you connect to it. So does a Mac on the network that was put to sleep (the Headless Mac needs this update for that).</li>
+<li><b>Reconnect When a Mac Comes Back</b> in the menu bar menu turns this off.</li>
+</ul>
+<p><b>Two Terminals, one Headless Mac.</b> A second Terminal you connect takes over, and the first is told which Mac took over. Nothing Bolt In does by itself takes the Mac from a Terminal that's using it. The Headless Mac needs this update too.</p>
+]]></description>
+            <enclosure url="https://github.com/timaholic/boltin-releases/releases/download/v1.3.0/BoltIn-1.3.0.dmg" length="2278229" type="application/octet-stream" sparkle:edSignature="mHDNdLLK9926iz7J/1yu3Wwo6+yfweppl25k7MpNXVwR4bLoAORwCgnQoFDX5RyxU3UitrUie8R09nGRIpaCCw=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Fri, 25 Dec 2026 13:10:04 -0700</pubDate>
             <link>https://gainware.io</link>
