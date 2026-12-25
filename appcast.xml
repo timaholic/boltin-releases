@@ -3,6 +3,24 @@
     <channel>
         <title>Bolt In</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Fri, 25 Dec 2026 13:10:04 -0700</pubDate>
+            <link>https://gainware.io</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p><b>⌘Tab goes to the Mac you're looking at.</b> While a Mac's window is in front, ⌘Tab, ⌘Space, Mission Control and the other system shortcuts work on that Mac, as in Screen Sharing.</p>
+<ul>
+<li>To get back to your own Mac, click another window or the Dock, or swipe between Spaces.</li>
+<li>Prefer the old way? Turn off <b>Send ⌘Tab and System Shortcuts to the Other Mac</b> in the menu bar menu.</li>
+<li>No more black bars: each window takes the shape of the other Mac's screen.</li>
+<li>In full screen the pointer now stays on the other Mac. A new setting brings back the push past the top edge for this Mac's menu bar.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/timaholic/boltin-releases/releases/download/v1.2.0/BoltIn-1.2.0.dmg" length="2233371" type="application/octet-stream" sparkle:edSignature="cEa9mGrQ77hdQnCufO3JcJtX+RQNC/P2ZoXi/i2NIw3vO0Ffq42pC9FwnNtAWlKlM4GVR9Fpt4IR9BFNtyq6Bw=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Tue, 22 Dec 2026 01:18:07 -0700</pubDate>
             <link>https://gainware.io</link>
