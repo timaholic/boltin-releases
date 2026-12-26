@@ -3,6 +3,26 @@
     <channel>
         <title>Bolt In</title>
         <item>
+            <title>1.3.1</title>
+            <pubDate>Fri, 25 Dec 2026 19:07:00 -0700</pubDate>
+            <link>https://gainware.io</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p><b>Thunderbolt only, and always the exact picture.</b> This version switches the network features off for now, and stops using the Mac's hardware video encoder.</p>
+<ul>
+<li>Bolt In connects over a Thunderbolt cable only. Macs on Wi-Fi or Ethernet are no longer listed, and there are no pairing codes.</li>
+<li>Every frame is sent exactly. If a burst is too much for the cable, the frame rate drops for a moment and the picture stays exact.</li>
+<li>Why: while testing, we hit a fault in the macOS video encoder driver that can restart the Mac. This version never starts that encoder.</li>
+<li>Low Network Impact is off, since nothing goes over a network.</li>
+<li>On the cable, a Mac still connects and comes back by itself.</li>
+<li>Update both Macs.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/timaholic/boltin-releases/releases/download/v1.3.1/BoltIn-1.3.1.dmg" length="2282138" type="application/octet-stream" sparkle:edSignature="5jHXoOImnnrDsqjsXToUaqKr1qanuEgFmI3zWrcYfrqtGCIqlu7qWf/Mh7FSTdFfpdhSvBglOn/l5PrlrPRxDw=="/>
+        </item>
+        <item>
             <title>1.3.0</title>
             <pubDate>Fri, 25 Dec 2026 15:54:52 -0700</pubDate>
             <link>https://gainware.io</link>
